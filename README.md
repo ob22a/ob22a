@@ -91,7 +91,51 @@
 </div>
 
 <!--START_SECTION:languages-->
-[object Promise]
+<div align="center">
+
+<svg width="100%" height="10" rx="5" xmlns="http://www.w3.org/2000/svg" style="border-radius: 5px; overflow: hidden;">
+  <rect x="0.00%" y="0" width="26.12%" height="10" fill="#3178c6" />
+  <rect x="26.12%" y="0" width="22.17%" height="10" fill="#3572A5" />
+  <rect x="48.29%" y="0" width="15.00%" height="10" fill="#A97BFF" />
+  <rect x="63.29%" y="0" width="13.62%" height="10" fill="#f1e05a" />
+  <rect x="76.91%" y="0" width="11.39%" height="10" fill="#DA5B0B" />
+  <rect x="88.30%" y="0" width="4.26%" height="10" fill="#f34b7d" />
+  <rect x="92.56%" y="0" width="3.54%" height="10" fill="#e34c26" />
+  <rect x="96.10%" y="0" width="2.25%" height="10" fill="#00B4AB" />
+  <rect x="98.35%" y="0" width="0.59%" height="10" fill="#563d7c" />
+  <rect x="98.94%" y="0" width="0.54%" height="10" fill="#b07219" />
+  <rect x="99.48%" y="0" width="0.17%" height="10" fill="#00ADD8" />
+  <rect x="99.64%" y="0" width="0.13%" height="10" fill="#38BDF8" />
+  <rect x="99.78%" y="0" width="0.09%" height="10" fill="#38BDF8" />
+  <rect x="99.86%" y="0" width="0.06%" height="10" fill="#2496ED" />
+</svg>
+
+<br/>
+
+<table width="100%">
+<tr>
+  <td align="center" width="20%"><b>#1</b><br/><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /><br/><sub><b>26.1%</b></sub></td>
+  <td align="center" width="20%"><b>#2</b><br/><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /><br/><sub><b>22.2%</b></sub></td>
+  <td align="center" width="20%"><b>#3</b><br/><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" /><br/><sub><b>15.0%</b></sub></td>
+  <td align="center" width="20%"><b>#4</b><br/><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /><br/><sub><b>13.6%</b></sub></td>
+  <td align="center" width="20%"><b>#5</b><br/><img src="https://img.shields.io/badge/Jupyter-DA5B0B?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" /><br/><sub><b>11.4%</b></sub></td>
+</tr>
+<tr>
+  <td align="center" width="20%"><b>#6</b><br/><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" /><br/><sub><b>4.3%</b></sub></td>
+  <td align="center" width="20%"><b>#7</b><br/><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" /><br/><sub><b>3.5%</b></sub></td>
+  <td align="center" width="20%"><b>#8</b><br/><img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" /><br/><sub><b>2.2%</b></sub></td>
+  <td align="center" width="20%"><b>#9</b><br/><img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" /><br/><sub><b>0.6%</b></sub></td>
+  <td align="center" width="20%"><b>#10</b><br/><img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /><br/><sub><b>0.5%</b></sub></td>
+</tr>
+<tr>
+  <td align="center" width="20%"><b>#11</b><br/><img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" /><br/><sub><b>0.2%</b></sub></td>
+  <td align="center" width="20%"><b>#12</b><br/><img src="https://img.shields.io/badge/EJS-1E293B?style=flat-square" alt="EJS" /><br/><sub><b>0.1%</b></sub></td>
+  <td align="center" width="20%"><b>#13</b><br/><img src="https://img.shields.io/badge/CMake-1E293B?style=flat-square" alt="CMake" /><br/><sub><b>0.1%</b></sub></td>
+  <td align="center" width="20%"><b>#14</b><br/><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /><br/><sub><b>0.1%</b></sub></td>
+</tr>
+</table>
+
+</div>
 <!--END_SECTION:languages-->
 
 <br/>
