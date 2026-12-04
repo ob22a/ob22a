@@ -73,10 +73,10 @@
     <p><sub>🔨 98 commits · ⭐ 1</sub></p>
   </td>
   <td width="50%">
-    <h3><a href="https://github.com/ob22a/Web-donation">Web-donation</a></h3>
-    <p>A comprehensive full-stack web application designed to bridge the gap between donors and Non-Governmental Organizations (NGOs). This platform facilitates transparent, secure, and efficient online donations for various campaigns and causes.</p>
-    <p><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" /> <img src="https://img.shields.io/badge/Bcrypt-1E293B?style=flat-square" alt="Bcrypt" /> <img src="https://img.shields.io/badge/Cloudinary-1E293B?style=flat-square" alt="Cloudinary" /></p>
-    <p><sub>🔨 49 commits · ⭐ 0</sub></p>
+    <h3><a href="https://github.com/ob22a/ml_big_data_lab_assignments">ml_big_data_lab_assignments</a></h3>
+    <p>No description yet.</p>
+    <p><img src="https://img.shields.io/badge/Jupyter-DA5B0B?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" /></p>
+    <p><sub>🔨 7 commits · ⭐ 0</sub></p>
   </td>
 </tr>
 </table>
@@ -91,49 +91,7 @@
 </div>
 
 <!--START_SECTION:languages-->
-<div align="center">
-
-<svg width="100%" height="10" rx="5" xmlns="http://www.w3.org/2000/svg" style="border-radius: 5px; overflow: hidden;">
-  <rect x="0.00%" y="0" width="26.81%" height="10" fill="#3178c6" />
-  <rect x="26.81%" y="0" width="22.76%" height="10" fill="#3572A5" />
-  <rect x="49.57%" y="0" width="15.39%" height="10" fill="#A97BFF" />
-  <rect x="64.96%" y="0" width="13.97%" height="10" fill="#f1e05a" />
-  <rect x="78.93%" y="0" width="9.57%" height="10" fill="#DA5B0B" />
-  <rect x="88.50%" y="0" width="4.38%" height="10" fill="#f34b7d" />
-  <rect x="92.88%" y="0" width="3.63%" height="10" fill="#e34c26" />
-  <rect x="96.50%" y="0" width="2.31%" height="10" fill="#00B4AB" />
-  <rect x="98.81%" y="0" width="0.61%" height="10" fill="#563d7c" />
-  <rect x="99.42%" y="0" width="0.17%" height="10" fill="#00ADD8" />
-  <rect x="99.59%" y="0" width="0.14%" height="10" fill="#38BDF8" />
-  <rect x="99.72%" y="0" width="0.09%" height="10" fill="#38BDF8" />
-  <rect x="99.81%" y="0" width="0.06%" height="10" fill="#2496ED" />
-</svg>
-
-<br/>
-
-<table width="100%">
-<tr>
-  <td align="center" width="20%"><b>#1</b><br/><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /><br/><sub><b>26.8%</b></sub></td>
-  <td align="center" width="20%"><b>#2</b><br/><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /><br/><sub><b>22.8%</b></sub></td>
-  <td align="center" width="20%"><b>#3</b><br/><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" /><br/><sub><b>15.4%</b></sub></td>
-  <td align="center" width="20%"><b>#4</b><br/><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /><br/><sub><b>14.0%</b></sub></td>
-  <td align="center" width="20%"><b>#5</b><br/><img src="https://img.shields.io/badge/Jupyter-DA5B0B?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" /><br/><sub><b>9.6%</b></sub></td>
-</tr>
-<tr>
-  <td align="center" width="20%"><b>#6</b><br/><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" /><br/><sub><b>4.4%</b></sub></td>
-  <td align="center" width="20%"><b>#7</b><br/><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" /><br/><sub><b>3.6%</b></sub></td>
-  <td align="center" width="20%"><b>#8</b><br/><img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" /><br/><sub><b>2.3%</b></sub></td>
-  <td align="center" width="20%"><b>#9</b><br/><img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" /><br/><sub><b>0.6%</b></sub></td>
-  <td align="center" width="20%"><b>#10</b><br/><img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" /><br/><sub><b>0.2%</b></sub></td>
-</tr>
-<tr>
-  <td align="center" width="20%"><b>#11</b><br/><img src="https://img.shields.io/badge/EJS-1E293B?style=flat-square" alt="EJS" /><br/><sub><b>0.1%</b></sub></td>
-  <td align="center" width="20%"><b>#12</b><br/><img src="https://img.shields.io/badge/CMake-1E293B?style=flat-square" alt="CMake" /><br/><sub><b>0.1%</b></sub></td>
-  <td align="center" width="20%"><b>#13</b><br/><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /><br/><sub><b>0.1%</b></sub></td>
-</tr>
-</table>
-
-</div>
+[object Promise]
 <!--END_SECTION:languages-->
 
 <br/>
@@ -151,7 +109,7 @@
 <!--START_SECTION:cp-stats-->
 <div align="center">
 
-**Codeforces** — [`ob22a`](https://codeforces.com/profile/ob22a) · rating **1091** (max 1091) · newbie · **125** solved ┆ 📁 [*Repository*](https://github.com/ob22a/Codeforce)<br/><br/>**LeetCode** — [`ob22a`](https://leetcode.com/ob22a) · **729** solved (317 easy / 349 medium / 63 hard) ┆ 📁 [*Repository*](https://github.com/ob22a/Leetcode)
+**Codeforces** — [`ob22a`](https://codeforces.com/profile/ob22a) · rating **1091** (max 1091) · newbie · **125** solved ┆ 📁 [*Repository*](https://github.com/ob22a/Codeforce)<br/><br/>**LeetCode** — [`ob22a`](https://leetcode.com/ob22a) · **729** solved (316 easy / 350 medium / 63 hard) ┆ 📁 [*Repository*](https://github.com/ob22a/Leetcode)
 
 </div>
 <!--END_SECTION:cp-stats-->
