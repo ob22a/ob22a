@@ -73,10 +73,10 @@
     <p><sub>🔨 98 commits · ⭐ 1</sub></p>
   </td>
   <td width="50%">
-    <h3><a href="https://github.com/ob22a/ml_big_data_lab_assignments">ml_big_data_lab_assignments</a></h3>
-    <p>No description yet.</p>
-    <p><img src="https://img.shields.io/badge/Jupyter-DA5B0B?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" /></p>
-    <p><sub>🔨 7 commits · ⭐ 0</sub></p>
+    <h3><a href="https://github.com/ob22a/Web-donation">Web-donation</a></h3>
+    <p>A comprehensive full-stack web application designed to bridge the gap between donors and Non-Governmental Organizations (NGOs). This platform facilitates transparent, secure, and efficient online donations for various campaigns and causes.</p>
+    <p><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" /> <img src="https://img.shields.io/badge/Bcrypt-1E293B?style=flat-square" alt="Bcrypt" /> <img src="https://img.shields.io/badge/Cloudinary-1E293B?style=flat-square" alt="Cloudinary" /></p>
+    <p><sub>🔨 49 commits · ⭐ 0</sub></p>
   </td>
 </tr>
 </table>
@@ -94,19 +94,19 @@
 <div align="center">
 
 <svg width="100%" height="10" rx="5" xmlns="http://www.w3.org/2000/svg" style="border-radius: 5px; overflow: hidden;">
-  <rect x="0.00%" y="0" width="26.12%" height="10" fill="#3178c6" />
-  <rect x="26.12%" y="0" width="22.17%" height="10" fill="#3572A5" />
-  <rect x="48.29%" y="0" width="15.00%" height="10" fill="#A97BFF" />
-  <rect x="63.29%" y="0" width="13.62%" height="10" fill="#f1e05a" />
-  <rect x="76.91%" y="0" width="11.39%" height="10" fill="#DA5B0B" />
-  <rect x="88.30%" y="0" width="4.26%" height="10" fill="#f34b7d" />
-  <rect x="92.56%" y="0" width="3.54%" height="10" fill="#e34c26" />
-  <rect x="96.10%" y="0" width="2.25%" height="10" fill="#00B4AB" />
-  <rect x="98.35%" y="0" width="0.59%" height="10" fill="#563d7c" />
-  <rect x="98.94%" y="0" width="0.54%" height="10" fill="#b07219" />
-  <rect x="99.48%" y="0" width="0.17%" height="10" fill="#00ADD8" />
-  <rect x="99.64%" y="0" width="0.13%" height="10" fill="#38BDF8" />
-  <rect x="99.78%" y="0" width="0.09%" height="10" fill="#38BDF8" />
+  <rect x="0.00%" y="0" width="25.79%" height="10" fill="#3178c6" />
+  <rect x="25.79%" y="0" width="21.89%" height="10" fill="#3572A5" />
+  <rect x="47.68%" y="0" width="14.81%" height="10" fill="#A97BFF" />
+  <rect x="62.48%" y="0" width="13.46%" height="10" fill="#f1e05a" />
+  <rect x="75.94%" y="0" width="11.25%" height="10" fill="#DA5B0B" />
+  <rect x="87.19%" y="0" width="4.21%" height="10" fill="#f34b7d" />
+  <rect x="91.40%" y="0" width="3.49%" height="10" fill="#e34c26" />
+  <rect x="94.89%" y="0" width="2.22%" height="10" fill="#00B4AB" />
+  <rect x="97.11%" y="0" width="1.80%" height="10" fill="#b07219" />
+  <rect x="98.90%" y="0" width="0.58%" height="10" fill="#563d7c" />
+  <rect x="99.48%" y="0" width="0.16%" height="10" fill="#00ADD8" />
+  <rect x="99.65%" y="0" width="0.13%" height="10" fill="#38BDF8" />
+  <rect x="99.78%" y="0" width="0.08%" height="10" fill="#38BDF8" />
   <rect x="99.86%" y="0" width="0.06%" height="10" fill="#2496ED" />
 </svg>
 
@@ -114,18 +114,18 @@
 
 <table width="100%">
 <tr>
-  <td align="center" width="20%"><b>#1</b><br/><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /><br/><sub><b>26.1%</b></sub></td>
-  <td align="center" width="20%"><b>#2</b><br/><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /><br/><sub><b>22.2%</b></sub></td>
-  <td align="center" width="20%"><b>#3</b><br/><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" /><br/><sub><b>15.0%</b></sub></td>
-  <td align="center" width="20%"><b>#4</b><br/><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /><br/><sub><b>13.6%</b></sub></td>
-  <td align="center" width="20%"><b>#5</b><br/><img src="https://img.shields.io/badge/Jupyter-DA5B0B?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" /><br/><sub><b>11.4%</b></sub></td>
+  <td align="center" width="20%"><b>#1</b><br/><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /><br/><sub><b>25.8%</b></sub></td>
+  <td align="center" width="20%"><b>#2</b><br/><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /><br/><sub><b>21.9%</b></sub></td>
+  <td align="center" width="20%"><b>#3</b><br/><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" /><br/><sub><b>14.8%</b></sub></td>
+  <td align="center" width="20%"><b>#4</b><br/><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /><br/><sub><b>13.5%</b></sub></td>
+  <td align="center" width="20%"><b>#5</b><br/><img src="https://img.shields.io/badge/Jupyter-DA5B0B?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" /><br/><sub><b>11.2%</b></sub></td>
 </tr>
 <tr>
-  <td align="center" width="20%"><b>#6</b><br/><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" /><br/><sub><b>4.3%</b></sub></td>
+  <td align="center" width="20%"><b>#6</b><br/><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" /><br/><sub><b>4.2%</b></sub></td>
   <td align="center" width="20%"><b>#7</b><br/><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" /><br/><sub><b>3.5%</b></sub></td>
   <td align="center" width="20%"><b>#8</b><br/><img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" /><br/><sub><b>2.2%</b></sub></td>
-  <td align="center" width="20%"><b>#9</b><br/><img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" /><br/><sub><b>0.6%</b></sub></td>
-  <td align="center" width="20%"><b>#10</b><br/><img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /><br/><sub><b>0.5%</b></sub></td>
+  <td align="center" width="20%"><b>#9</b><br/><img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /><br/><sub><b>1.8%</b></sub></td>
+  <td align="center" width="20%"><b>#10</b><br/><img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" /><br/><sub><b>0.6%</b></sub></td>
 </tr>
 <tr>
   <td align="center" width="20%"><b>#11</b><br/><img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" /><br/><sub><b>0.2%</b></sub></td>
